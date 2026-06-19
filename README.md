@@ -1,1 +1,3 @@
-# experiments
+# About
+    Mikael Merritt Design
+    
